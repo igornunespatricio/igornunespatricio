@@ -21,7 +21,7 @@ Currently working as a Data & Systems Support Specialist at [Airswift](https://w
 <div>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="70" />&nbsp;&nbsp
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" width="70" />&nbsp;&nbsp
-  <img src="./images/aws.jpg" width="70"/>&nbsp;&nbsp
+  <img src="./images/aws.png" width="70"/>&nbsp;&nbsp
   <img src="./images/Databricks_Logo.png" width="70"/>&nbsp;&nbsp
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/terraform/terraform-original.svg" width="70" />&nbsp;&nbsp
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="70" />
